@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevToolbox Lite — JSON & .env Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>DevToolbox Lite</h1>
+      <p>Fast, offline JSON formatter, validator, and <code>.env</code> converter for web developers.</p>
+    </header>
+    <div class="toolbar">
+      <button id="formatBtn">Format JSON</button>
+      <button id="minifyBtn">Minify JSON</button>
+      <button id="toEnvBtn">Convert to .env</button>
+      <button id="copyBtn" class="secondary">Copy Output</button>
+    </div>
+    <div class="editor-grid">
+      <div>
+        <label for="inputArea">Input (Raw JSON)</label>
+        <textarea id="inputArea" placeholder='{"app":"web-starter","port":3000,"debug":true}'></textarea>
+      </div>
+      <div>
+        <label for="outputArea">Output</label>
+        <textarea id="outputArea" readonly placeholder="Formatted result appears here..."></textarea>
+      </div>
+    </div>
+    <p id="status" class="status">Ready</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
