@@ -3,32 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DevToolbox Lite — JSON & .env Converter</title>
+  <title>DevToolbox Lite — JSON, .env, Base64 & JWT Utility</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main class="container">
     <header>
-      <h1>DevToolbox Lite</h1>
-      <p>Fast, offline JSON formatter, validator, and <code>.env</code> converter for web developers.</p>
+      <h1>DevToolbox Lite <span class="badge">v0.2.0</span></h1>
+      <p>Fast, offline JSON formatter, <code>.env</code> converter, Base64 encoder/decoder, and JWT inspector.</p>
     </header>
     <div class="toolbar">
       <button id="formatBtn">Format JSON</button>
       <button id="minifyBtn">Minify JSON</button>
-      <button id="toEnvBtn">Convert to .env</button>
+      <button id="toEnvBtn">JSON &rarr; .env</button>
+      <button id="b64EncBtn">Base64 Encode</button>
+      <button id="b64DecBtn">Base64 Decode</button>
+      <button id="jwtBtn">Decode JWT</button>
       <button id="copyBtn" class="secondary">Copy Output</button>
     </div>
     <div class="editor-grid">
       <div>
-        <label for="inputArea">Input (Raw JSON)</label>
+        <label for="inputArea">Input (JSON, Text, Base64, or JWT)</label>
         <textarea id="inputArea" placeholder='{"app":"web-starter","port":3000,"debug":true}'></textarea>
       </div>
       <div>
         <label for="outputArea">Output</label>
-        <textarea id="outputArea" readonly placeholder="Formatted result appears here..."></textarea>
+        <textarea id="outputArea" readonly placeholder="Result appears here..."></textarea>
       </div>
     </div>
-    <p id="status" class="status">Ready</p>
+    <p id="status" class="status">Ready — 100% client-side, zero data leaves your browser.</p>
   </main>
   <script src="app.js"></script>
 </body>

@@ -1,11 +1,15 @@
 ﻿# DevToolbox Lite
 
-Zero-dependency browser utility for formatting JSON, validating syntax, and converting JSON config objects into `.env` files locally without sending data to a server.
+Zero-dependency, offline-first browser utility for web developers to format JSON, convert config objects into `.env` files, encode/decode Base64, and inspect JWT tokens locally without sending sensitive data to external servers.
+
+**Live Demo:** https://github.io
 
 ## Features
-- **Instant JSON Formatter & Minifier** with clear syntax error feedback
-- **JSON to `.env` Converter** for rapid web app environment setup
-- **100% Client-Side** — safe for local config files and keys
+- **JSON Formatter & Minifier** with instant syntax validation
+- **JSON to `.env` Converter** for rapid environment variable setup
+- **UTF-8 Safe Base64 Encoder & Decoder**
+- **Offline JWT Inspector** (decodes header and payload locally)
+- **100% Client-Side** — safe for local config files, secrets, and tokens
 
 ## Quick Start
 Open `index.html` directly in any modern browser, or run a local server:
